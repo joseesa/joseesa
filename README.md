@@ -1,26 +1,26 @@
-# Formulário com Validação
+# Olá, eu sou José Elias! 👋
 
-Projeto desenvolvido em dupla durante o Desafio 2
-do Programa Trilhas.
+Sou estudante e participante do Programa Trilhas,
+na área de desenvolvimento Front-end.
 
-## Tecnologias
+Estou aprimorando meus conhecimentos em programação,
+desenvolvimento web e lógica de programação, buscando
+evoluir profissionalmente na área de tecnologia.
 
-- HTML5
-- CSS3
-- JavaScript
+## Tecnologias e ferramentas
 
-## Funcionalidades
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-- Formulário de inscrição.
-- Layout responsivo.
-- Validação de CPF, telefone, e-mail e data de nascimento.
-- Exibição de mensagens de erro.
+## Meus projetos
 
-## Como executar
+- [Meu Portfólio](https://github.com/joseesa/meu-portfolio)
+- [GameTeam Manager](https://github.com/joseesa/gameteam-manager)
+- [Formulário com Validação](https://github.com/rodrigo15santos001-cell/desafio2/tree/feat/formulario-validacao)
 
-Clone o repositório na branch feat/formulario-validacao
-e abra o arquivo index.html no navegador.
+## Portfólio
 
-## Desenvolvimento
-
-Projeto realizado em dupla no Programa Trilhas.
+[Conheça meu portfólio profissional](https://joseesa.github.io/meu-portfolio/)
